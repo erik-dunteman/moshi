@@ -111,7 +111,7 @@ class Connection:
                     sentence += token
                     sys.stdout.write(f"\r{GREEN}{sentence.lstrip()}{RESET}")
                     sys.stdout.flush()
-                    if sentence.strip()[-1] in [".", "!", "?"]:
+                    if sentence.strip().endswith((".", "!", "?")):
                         sys.stdout.write("\n")
                         sentence = ""
 
